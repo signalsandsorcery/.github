@@ -10,6 +10,12 @@ Signals & Sorcery is an open-source ecosystem for building custom audio applicat
 
 [Project website](https://signalsandsorcery.com/) · [Build an audio app](https://signalsandsorcery.com/build-audio-apps/) · [Component catalog](https://signalsandsorcery.com/components/) · [GitHub Discussions](https://github.com/orgs/signalsandsorcery/discussions)
 
+## Interactive music
+
+In the target architecture, [Studio](https://github.com/signalsandsorcery/studio) generates the parts of a song and prepares a transition from every part to every other part. One [`.sasplay` file](https://github.com/signalsandsorcery/sas-interactive-contract) carries the stems, timing and transition rules to [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player). After a verse, the listener can jump straight to the break or let the player choose what comes next.
+
+[![Studio exports one song. Minstrel can play the chorus before or after the break.](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.svg)](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.svg)
+
 ## Start with Grimoire
 
 [**Grimoire**](https://github.com/signalsandsorcery/grimoire-daw-engine) is the early headless DAW engine and the best entry point for developers. Its JSON-RPC interface lets a separate UI drive the engine. The repository shows how session state, musical time, scheduling, and audio processing fit together.
@@ -19,6 +25,14 @@ Signals & Sorcery is an open-source ecosystem for building custom audio applicat
 | An audio engine or mixer | [Runecraft](https://github.com/signalsandsorcery/runecraft-audio-core) for shared realtime contracts, [Aethergate](https://github.com/signalsandsorcery/aethergate-audio-platform) for devices and meters, and [Leyline](https://github.com/signalsandsorcery/leyline-audio-graph) and [Cantrips](https://github.com/signalsandsorcery/cantrips-audio-dsp) for the audio graph and mixer DSP |
 | A sequencer or session editor | [Orrery](https://github.com/signalsandsorcery/orrery-musical-time) for tempo and musical time, [Procession](https://github.com/signalsandsorcery/procession-timeline-engine) for playback scheduling, and [Tapestry](https://github.com/signalsandsorcery/tapestry-session-model) for tracks, clips, scenes, and project state |
 | A plug-in host or audio tool | [Summoner](https://github.com/signalsandsorcery/summoner-plugin-host) for out-of-process plug-in hosting, [Familiar](https://github.com/signalsandsorcery/familiar-plugin-sdk) for the plug-in SDK, [Glyphwork](https://github.com/signalsandsorcery/glyphwork-audio-ui) for audio UI widgets, and [Scriptorium](https://github.com/signalsandsorcery/scriptorium-audio-media) for decoding, encoding, and recording |
+
+### Components by platform
+
+Studio and Minstrel share Rust libraries for musical time, clip scheduling, media, mixing, audio devices and real-time safety. In the player, [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) chooses and times transitions.
+
+[![Shared Rust libraries and product-specific components across Studio on macOS, Windows, Linux and the web, and Minstrel on the web, Android and iOS.](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/02-Component-map.svg)](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/02-Component-map.svg)
+
+[Editable diagrams and source](https://github.com/signalsandsorcery/.github/tree/main/profile/diagrams)
 
 ## Applications and formats
 
