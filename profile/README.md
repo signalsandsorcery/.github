@@ -6,15 +6,15 @@
   </a>
 </p>
 
-Signals & Sorcery is an open-source ecosystem for building custom audio applications. Its modular Rust components cover the path from audio devices and sample files to musical time, realtime playback, plug-in hosting, and project editing. Use individual components in your own app, or explore how they fit together in [Grimoire](https://github.com/signalsandsorcery/grimoire-daw-engine).
+Signals & Sorcery is a platform for authoring and playing interactive music. The goal is for artists to compose in Lab and listeners to shape how each song unfolds in Minstrel. Its modular Rust components cover the path from audio devices and sample files to musical time, realtime playback, plug-in hosting, and project editing. Use individual components in your own app, or explore how they fit together in [Grimoire](https://github.com/signalsandsorcery/grimoire-daw-engine).
 
 [Project website](https://signalsandsorcery.com/) · [Build an audio app](https://signalsandsorcery.com/build-audio-apps/) · [Component catalog](https://signalsandsorcery.com/components/) · [GitHub Discussions](https://github.com/orgs/signalsandsorcery/discussions)
 
 ## Interactive music
 
-In the target architecture, [Studio](https://github.com/signalsandsorcery/studio) generates the parts of a song and prepares a transition from every part to every other part. One [`.sasplay` file](https://github.com/signalsandsorcery/sas-interactive-contract) carries the stems, timing and transition rules to [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player). After a verse, the listener can jump straight to the break or let the player choose what comes next.
+In the target architecture, [Lab](https://github.com/signalsandsorcery/studio) generates the parts of a song and prepares a transition from every part to every other part. One [`.sasplay` file](https://github.com/signalsandsorcery/sas-interactive-contract) carries the stems, timing and transition rules to [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player). After a verse, the listener can jump straight to the break or let the player choose what comes next.
 
-[![Studio exports one song. Minstrel can play the chorus before or after the break.](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.svg)](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.svg)
+[![Lab exports one song. Minstrel can play the chorus before or after the break.](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.png)](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.png)
 
 ## Start with Grimoire
 
@@ -28,19 +28,19 @@ In the target architecture, [Studio](https://github.com/signalsandsorcery/studio
 
 ### Components by platform
 
-Studio and Minstrel share Rust libraries for musical time, clip scheduling, media, mixing, audio devices and real-time safety. In the player, [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) chooses and times transitions.
+Lab and Minstrel share Rust libraries for musical time, clip scheduling, media, mixing, audio devices and real-time safety. In the player, [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) chooses and times transitions.
 
-[![Shared Rust libraries and product-specific components across Studio on macOS, Windows, Linux and the web, and Minstrel on the web, Android and iOS.](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/02-Component-map.svg)](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/02-Component-map.svg)
+[![Shared Rust libraries and product-specific components across Lab on macOS, Windows, Linux and the web, and Minstrel on the web, Android and iOS.](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/02-Component-map.png)](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/02-Component-map.png)
 
-[Editable diagrams and source](https://github.com/signalsandsorcery/.github/tree/main/profile/diagrams)
+[Download both editable diagrams](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/Signals-and-Sorcery.drawio) · [SVGs, editable source and instructions](https://github.com/signalsandsorcery/.github/tree/main/profile/diagrams)
 
 ## Applications and formats
 
-- [**Studio**](https://github.com/signalsandsorcery/studio) is the desktop DAW, with source and contributor instructions. [Download Studio](https://signalsandsorcery.com/downloads/).
+- [**Lab**](https://github.com/signalsandsorcery/studio) is the planned name for the generative DAW. The current desktop release exports linear audio. [Download Studio](https://signalsandsorcery.com/downloads/).
 - [**Minstrel**](https://github.com/signalsandsorcery/minstrel-audio-player) is an early interactive music player with a Rust playback core and browser prototype. [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) handles nonlinear music progression and transitions.
-- The [**arrangement export contract**](https://github.com/signalsandsorcery/sas-arrangement-export-contract) documents Studio’s arrangement exports. The [**interactive music contract**](https://github.com/signalsandsorcery/sas-interactive-contract) defines the draft `.sasplay` bundle format.
+- The [**arrangement export contract**](https://github.com/signalsandsorcery/sas-arrangement-export-contract) documents Lab’s arrangement exports. The [**interactive music contract**](https://github.com/signalsandsorcery/sas-interactive-contract) defines the draft `.sasplay` bundle format.
 
-The Rust components are MIT-licensed. Studio is GPL-3.0-only. Check each repository for its build instructions, platform support, and current status.
+The Rust components are MIT-licensed. Lab is GPL-3.0-only. Check each repository for its build instructions, platform support, and current status.
 
 ## Join the project
 

@@ -1,8 +1,8 @@
 {
   "brand": "Signals & Sorcery",
   "scope": "TARGET ARCHITECTURE",
-  "studio": {
-    "product": "Studio",
+  "lab": {
+    "product": "Lab",
     "role": "Generative DAW",
     "platforms": ["macOS", "Windows", "Linux", "Web (Wasm)"],
     "tracks": ["Keys", "Bass", "Drums"],
@@ -18,15 +18,15 @@
     "parts": {
       "A": {
         "name": "Verse",
-        "color": "#2A56C6"
+        "color": "#98E9C0"
       },
       "B": {
         "name": "Chorus",
-        "color": "#8152B0"
+        "color": "#F5F0DF"
       },
       "C": {
         "name": "Break",
-        "color": "#B44D19"
+        "color": "#A5D7E3"
       }
     },
     "export": "Export stems, timing and transitions",
@@ -55,35 +55,35 @@
     {
       "name": "Orrery",
       "role": "Musical time",
-      "studio": "Set the tempo, meter and beat grid.",
+      "lab": "Set the tempo, meter and beat grid.",
       "player": "Align a change to the next beat or bar.",
       "map": ["Define the tempo and meter map", "Find the next beat or bar"]
     },
     {
       "name": "Procession",
       "role": "Timeline scheduling",
-      "studio": "Schedule clips and launch scenes.",
+      "lab": "Schedule clips and launch scenes.",
       "player": "Schedule clips in arrangement mode.",
       "map": ["Sequence clips and scenes", "Schedule clips in arrangement mode"]
     },
     {
       "name": "Scriptorium",
       "role": "Audio files and streams",
-      "studio": "Record audio and encode stems.",
+      "lab": "Record audio and encode stems.",
       "player": "Load and decode the stems.",
       "map": ["Record, store and encode audio", "Stream and decode stems"]
     },
     {
       "name": "Cantrips",
       "role": "Audio processing",
-      "studio": "Apply effects and balance tracks.",
+      "lab": "Apply effects and balance tracks.",
       "player": "Mix stems and limit peaks.",
       "map": ["Mix tracks and apply effects", "Mix stems and control peaks"]
     },
     {
       "name": "Aethergate",
       "role": "Audio input and output",
-      "studio": "Capture audio and monitor the mix.",
+      "lab": "Capture audio and monitor the mix.",
       "player": "Send audio to the browser or device.",
       "map": [
         "Core Audio",
@@ -98,7 +98,7 @@
     {
       "name": "Runecraft",
       "role": "Real-time safety",
-      "studio": "Apply edits without interrupting audio.",
+      "lab": "Apply edits without interrupting audio.",
       "player": "Pass controls safely to the audio thread.",
       "map": ["Send edits without blocking audio", "Pass controls and meter readings"]
     }
