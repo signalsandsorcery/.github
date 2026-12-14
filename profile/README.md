@@ -1,11 +1,5 @@
 <h1 align="center">Signals &amp; Sorcery</h1>
 
-<p align="center">
-  <a href="https://github.com/signalsandsorcery/grimoire-daw-engine">
-    <img src="https://raw.githubusercontent.com/signalsandsorcery/grimoire-daw-engine/6e4ca6f6afed2c5d6529344b34211e1366154e42/docs/images/daw-engine.png" width="540" alt="Grimoire illustration from Signals &amp; Sorcery">
-  </a>
-</p>
-
 Signals & Sorcery is a platform for authoring and playing interactive music. The goal is for artists to compose in Lab and listeners to shape how each song unfolds in Minstrel. Its modular Rust components cover the path from audio devices and sample files to musical time, realtime playback, plug-in hosting, and project editing. Use individual components in your own app, or explore how they fit together in [Grimoire](https://github.com/signalsandsorcery/grimoire-daw-engine).
 
 [Project website](https://signalsandsorcery.com/) · [Build an audio app](https://signalsandsorcery.com/build-audio-apps/) · [Component catalog](https://signalsandsorcery.com/components/) · [GitHub Discussions](https://github.com/orgs/signalsandsorcery/discussions)
