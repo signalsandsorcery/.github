@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shiehn/signals-and-sorcery-docs/6c6b4580039a478d94d475b639cdab0b6b92d3e8/src/.vuepress/public/sas_logo_two.png" alt="Signals &amp; Sorcery illustrated synthesizer artwork" width="480">
+</p>
+
 <h1 align="center">Signals &amp; Sorcery</h1>
 
 Signals & Sorcery is a platform for authoring and playing interactive music. The goal is for artists to compose in Lab and listeners to shape how each song unfolds in Minstrel. Its modular Rust components cover the path from audio devices and sample files to musical time, realtime playback, plug-in hosting, and project editing. Use individual components in your own app, or explore how they fit together in [Grimoire](https://github.com/signalsandsorcery/grimoire-daw-engine).
