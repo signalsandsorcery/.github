@@ -10,7 +10,9 @@ Signals & Sorcery is a platform for authoring and playing interactive music. The
 
 ## Interactive music
 
-In the target architecture, [Lab](https://github.com/signalsandsorcery/studio) generates the parts of a song and prepares a transition from every part to every other part. One [`.sasplay` file](https://github.com/signalsandsorcery/sas-interactive-contract) carries the stems, timing and transition rules to [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player). After a verse, the listener can jump straight to the break or let the player choose what comes next.
+In the first [Lab](https://github.com/signalsandsorcery/studio) phase, the Track Arranger orders scenes in one song. A separate Transitions view defines how each scene leads to every other scene, how it enters from silence and how it exits to silence. Lab renders the scenes and transitions into a [`.sasplay` file](https://github.com/signalsandsorcery/sas-interactive-contract) that [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player) can play along the authored routes.
+
+The second phase lets one project contain multiple songs. Minstrel will address songs and scenes as destinations, so an authored route can move between songs or jump directly to a scene in another song. [Explore the planned authoring workflow](https://signalsandsorcery.com/app/#from-studio-to-lab).
 
 [![Lab exports one song. Minstrel can play the chorus before or after the break.](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.png)](https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/diagrams/01-Music-flow.png)
 
