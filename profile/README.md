@@ -10,7 +10,7 @@ Signals & Sorcery is a platform for authoring and playing interactive music. The
 
 ## Interactive music
 
-In the first [Lab](https://github.com/signalsandsorcery/studio) phase, the Track Arranger orders scenes in one song. A separate Transitions view defines how each scene leads to every other scene, how it enters from silence and how it exits to silence. Lab renders the scenes and transitions into a [`.sasplay` file](https://github.com/signalsandsorcery/sas-interactive-contract) that [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player) can play along the authored routes.
+In the first [Lab](https://github.com/signalsandsorcery/studio) phase, the Track Arranger orders scenes in one song. A separate Transitions view defines how each scene leads to every other scene, how it enters from silence and how it exits to silence. Lab renders the scenes and transitions into a [`.sasplay` file](https://github.com/signalsandsorcery/runepact-contract) that [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player) can play along the authored routes.
 
 The second phase lets one project contain multiple songs. Minstrel will address songs and scenes as destinations, so an authored route can move between songs or jump directly to a scene in another song. [Explore the planned authoring workflow](https://signalsandsorcery.com/app/#from-studio-to-lab).
 
@@ -38,7 +38,7 @@ Lab and Minstrel share Rust libraries for musical time, clip scheduling, media, 
 
 - [**Lab**](https://github.com/signalsandsorcery/studio) is the planned name for the generative DAW. The current desktop release exports linear audio. [Download Studio](https://signalsandsorcery.com/downloads/).
 - [**Minstrel**](https://github.com/signalsandsorcery/minstrel-audio-player) is an early interactive music player with a Rust playback core and browser prototype. [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) handles nonlinear music progression and transitions.
-- The [**arrangement export contract**](https://github.com/signalsandsorcery/sas-arrangement-export-contract) documents Lab’s arrangement exports. The [**interactive music contract**](https://github.com/signalsandsorcery/sas-interactive-contract) defines the draft `.sasplay` bundle format.
+- The [**arrangement export contract**](https://github.com/signalsandsorcery/sas-arrangement-export-contract) documents Lab’s arrangement exports. The [**interactive music contract**](https://github.com/signalsandsorcery/runepact-contract) defines the draft `.sasplay` bundle format.
 
 The Rust components are MIT-licensed. Lab is GPL-3.0-only. Check each repository for its build instructions, platform support, and current status.
 
