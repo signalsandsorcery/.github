@@ -50,7 +50,7 @@ Lab and Minstrel share Rust libraries for musical time, clip scheduling, media, 
 - [**Minstrel**](https://github.com/signalsandsorcery/minstrel-audio-player) is an early interactive music player with a Rust playback core and browser prototype. [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) handles nonlinear music progression and transitions.
 - The [**arrangement export contract**](https://github.com/signalsandsorcery/sas-arrangement-export-contract) documents Lab’s arrangement exports. The [**interactive music contract**](https://github.com/signalsandsorcery/runepact-contract) defines the draft `.sasplay` bundle format.
 
-The Rust components are MIT-licensed. Lab is GPL-3.0-only, and the Minstrel workspace declares GPL-3.0-or-later. Check each repository for its build instructions, platform support, and current status.
+The Rust components and Minstrel are MIT-licensed. Lab is GPL-3.0-only. Check each repository for its build instructions, platform support, and current status.
 
 ## Join the project
 
