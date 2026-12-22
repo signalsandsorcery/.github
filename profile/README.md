@@ -8,6 +8,16 @@ Signals & Sorcery is a platform for authoring and playing interactive music. The
 
 [Project website](https://signalsandsorcery.com/) · [Build an audio app](https://signalsandsorcery.com/build-audio-apps/) · [Component catalog](https://signalsandsorcery.com/components/) · [GitHub Discussions](https://github.com/orgs/signalsandsorcery/discussions)
 
+## Who it's for
+
+| You are | Start here |
+| --- | --- |
+| A musician or producer | [Studio](https://signalsandsorcery.com/app/), the desktop app available today. Set a key, chords and tempo, generate MIDI and audio parts that fit, then arrange and export the song. |
+| An artist who wants listeners to shape a song | [The Lab to Minstrel workflow](https://signalsandsorcery.com/#interactive-music), in development. You author the parts and the transitions between them, and each listener chooses a path. |
+| A game or app developer who needs adaptive music | [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) for timed transitions between parts, the [`.sasplay` format](https://github.com/signalsandsorcery/runepact-contract) and the [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player) player prototype. |
+| An audio developer working in Rust | [The component catalog](https://signalsandsorcery.com/components/) and [Grimoire](https://github.com/signalsandsorcery/grimoire-daw-engine). Take one library or the whole engine. |
+| Someone automating music work with scripts or agents | [Studio's CLI and local HTTP API](https://signalsandsorcery.com/automation/) and the [plain-text component index](https://signalsandsorcery.com/llms.txt). |
+
 ## Interactive music
 
 In the first [Lab](https://github.com/signalsandsorcery/studio) phase, the Track Arranger orders scenes in one song. A separate Transitions view defines how each scene leads to every other scene, how it enters from silence and how it exits to silence. Lab renders the scenes and transitions into a [`.sasplay` file](https://github.com/signalsandsorcery/runepact-contract) that [Minstrel](https://github.com/signalsandsorcery/minstrel-audio-player) can play along the authored routes.
@@ -40,7 +50,7 @@ Lab and Minstrel share Rust libraries for musical time, clip scheduling, media, 
 - [**Minstrel**](https://github.com/signalsandsorcery/minstrel-audio-player) is an early interactive music player with a Rust playback core and browser prototype. [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) handles nonlinear music progression and transitions.
 - The [**arrangement export contract**](https://github.com/signalsandsorcery/sas-arrangement-export-contract) documents Lab’s arrangement exports. The [**interactive music contract**](https://github.com/signalsandsorcery/runepact-contract) defines the draft `.sasplay` bundle format.
 
-The Rust components are MIT-licensed. Lab is GPL-3.0-only. Check each repository for its build instructions, platform support, and current status.
+The Rust components are MIT-licensed. Lab is GPL-3.0-only, and the Minstrel workspace declares GPL-3.0-or-later. Check each repository for its build instructions, platform support, and current status.
 
 ## Join the project
 
