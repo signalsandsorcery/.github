@@ -32,9 +32,9 @@ The second phase lets one project contain multiple songs. Minstrel will address 
 
 | What you’re building | Where to look |
 | --- | --- |
-| An audio engine or mixer | [Runecraft](https://github.com/signalsandsorcery/runecraft-audio-core) for shared realtime contracts, [Aethergate](https://github.com/signalsandsorcery/aethergate-audio-platform) for devices and meters, and [Leyline](https://github.com/signalsandsorcery/leyline-audio-graph) and [Cantrips](https://github.com/signalsandsorcery/cantrips-audio-dsp) for the audio graph and mixer DSP |
-| A sequencer or session editor | [Orrery](https://github.com/signalsandsorcery/orrery-musical-time) for tempo and musical time, [Procession](https://github.com/signalsandsorcery/procession-timeline-engine) for playback scheduling, and [Tapestry](https://github.com/signalsandsorcery/tapestry-session-model) for tracks, clips, scenes, and project state |
-| A plug-in host or audio tool | [Summoner](https://github.com/signalsandsorcery/summoner-plugin-host) for out-of-process plug-in hosting, [Familiar](https://github.com/signalsandsorcery/familiar-plugin-sdk) for the plug-in SDK, [Glyphwork](https://github.com/signalsandsorcery/glyphwork-audio-ui) for audio UI widgets, and [Scriptorium](https://github.com/signalsandsorcery/scriptorium-audio-media) for decoding, encoding, and recording |
+| An audio engine or mixer | [Runecraft](https://github.com/signalsandsorcery/runecraft-audio-core) for shared realtime contracts, [Aethergate](https://github.com/signalsandsorcery/aethergate-audio-platform) for audio devices, and [Leyline](https://github.com/signalsandsorcery/leyline-audio-graph) and [Cantrips](https://github.com/signalsandsorcery/cantrips-audio-dsp) for the audio graph and mixer DSP |
+| A sequencer or session editor | [Orrery](https://github.com/signalsandsorcery/orrery-musical-time) for tempo and musical time, [Procession](https://github.com/signalsandsorcery/procession-timeline-engine) for playback scheduling, and [Tapestry](https://github.com/signalsandsorcery/tapestry-session-model) for crash-safe project storage (the session model is planned) |
+| A plug-in host or audio tool | [Summoner](https://github.com/signalsandsorcery/summoner-plugin-host) for out-of-process plug-in hosting, [Familiar](https://github.com/signalsandsorcery/familiar-plugin-sdk) for the early extension ABI, [Glyphwork](https://github.com/signalsandsorcery/glyphwork-audio-ui) for early audio UI helpers, and [Scriptorium](https://github.com/signalsandsorcery/scriptorium-audio-media) for decoding, encoding, and recording |
 
 ### Components by platform
 
@@ -50,7 +50,7 @@ Lab and Minstrel share Rust libraries for musical time, clip scheduling, media, 
 - [**Minstrel**](https://github.com/signalsandsorcery/minstrel-audio-player) is an early interactive music player with a Rust playback core and browser prototype. [Wayfinder](https://github.com/signalsandsorcery/wayfinder-interactive-music) handles nonlinear music progression and transitions.
 - The [**arrangement export contract**](https://github.com/signalsandsorcery/sas-arrangement-export-contract) documents Lab’s arrangement exports. The [**interactive music contract**](https://github.com/signalsandsorcery/runepact-contract) defines the draft `.sasplay` bundle format.
 
-The Rust components are MIT-licensed. Lab is GPL-3.0-only, and the Minstrel workspace declares GPL-3.0-or-later. Check each repository for its build instructions, platform support, and current status.
+The Rust components, Minstrel and Wayfinder are MIT-licensed. Lab is GPL-3.0-only. Check each repository for its build instructions, platform support, and current status.
 
 ## Join the project
 
