@@ -30,3 +30,12 @@ A published version of a file format does not change. A change to `.sasplay` or 
 ## Licence
 
 Your contribution is under the licence of the repository you send it to: MIT for the components, Minstrel, Wayfinder and the formats, GPL-3.0-only for Studio. Send only work that you may license that way, and name the source of anything you did not make.
+
+## Project governance and security
+
+- [Security policy](SECURITY.md) — private vulnerability reporting
+- [Governance](GOVERNANCE.md) — decision process, licence commitment, and how to fork and continue
+- [Maintainers](MAINTAINERS.md) — active maintainers and open roles
+- [Stability tiers and 1.0 criteria](STABILITY.md)
+- [Release runbook](RELEASE-RUNBOOK.md)
+
