@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shiehn/signals-and-sorcery-docs/6c6b4580039a478d94d475b639cdab0b6b92d3e8/src/.vuepress/public/sas_logo_two.png" alt="Signals &amp; Sorcery illustrated synthesizer artwork" width="100%">
+  <img src="https://raw.githubusercontent.com/signalsandsorcery/.github/main/profile/sas_logo_two.png" alt="Signals &amp; Sorcery illustrated synthesizer artwork" width="100%">
 </p>
 
 <h1 align="center">Signals &amp; Sorcery</h1>
