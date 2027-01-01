@@ -14,9 +14,11 @@ Signals & Sorcery is currently maintained by its founder (`@shiehn`). Adding co-
 
 Every reusable component, player, and format repository stays **MIT**:
 
-- `runecraft-audio-core`, `orrery-musical-time`, `leyline-audio-graph`, `cantrips-audio-dsp`, `aethergate-audio-platform`, `procession-timeline-engine`, `scriptorium-audio-media`, `tapestry-session-model`, `summoner-plugin-host`, `familiar-plugin-sdk`, `wayfinder-interactive-music`, `minstrel-audio-player`, `grimoire-daw-engine`, `glyphwork-audio-ui`, `blueprints`, `runepact-contract`, and `sas-arrangement-export-contract`.
+- `runecraft-audio-core`, `orrery-musical-time`, `leyline-audio-graph`, `cantrips-audio-dsp`, `aethergate-audio-platform`, `procession-timeline-engine`, `scriptorium-audio-media`, `tapestry-session-model`, `summoner-plugin-host`, `familiar-plugin-sdk`, `wayfinder-interactive-music`, `minstrel-audio-player`, `grimoire-daw-engine`, `glyphwork-audio-ui`, `simulacrum-synth`, `athanor-packer`, `blueprints`, `runepact-contract`, and `sas-arrangement-export-contract`.
 
-MIT repositories guard their dependency trees in CI with `cargo deny check` (Rust) or zero-dependency/licence checks (TypeScript) so GPL, LGPL, or AGPL dependencies cannot enter silently.
+The Rust repositories guard their dependency trees in CI with `cargo deny check`, so that GPL, LGPL, or AGPL dependencies cannot enter silently. Glyphwork's CI refuses any outside dependency. `simulacrum-synth`, `athanor-packer` and `sas-arrangement-export-contract` have no such check yet.
+
+The `*-wasm-headless` repositories and `signalsmith-stretch-wasm` are builds of other people's work. Each keeps the licence of its original, and some of those are GPL: read the `LICENSE` there.
 
 **Studio** (`studio`) is licensed under **GPL-3.0-only**.
 
@@ -28,5 +30,5 @@ Anyone may fork and continue Signals & Sorcery without upstream permission under
 2. **Preserve licence files and attribution:** keep `LICENSE` intact in MIT forks and obey GPL-3.0-only (including corresponding source) for Studio forks.
 3. **Keep builds reproducible:** cross-repository dependencies are pinned either to published `crates.io` versions or to exact 40-character git commit SHAs in `Cargo.toml` or `.github/siblings.txt` — never floating branches.
 4. **Update pins in your fork:** when you change a forked dependency, update its `rev = "<sha>"` in `Cargo.toml` (and `allow-git` in `deny.toml` if the repository URL changes) or its entry in `.github/siblings.txt`.
-5. **Run CI in your fork:** every component repository includes `.github/workflows/ci.yml` covering formatting, lints, tests, and licence checks.
+5. **Run CI in your fork:** every repository named above has its checks in `.github/workflows/` (`validate.yml` in `sas-arrangement-export-contract`, `ci.yml` in all others).
 6. **Rename crate prefixes if publishing publicly:** if upstream `crates.io` ownership is unavailable, publish forked crates under your own prefix or registry and keep `STABILITY.md` criteria in view.

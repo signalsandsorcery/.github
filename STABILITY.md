@@ -1,11 +1,12 @@
 # Stability tiers and 1.0 criteria
 
-Component statuses on [signalsandsorcery.com/components](https://signalsandsorcery.com/components/) use three tiers.
+Component statuses on [signalsandsorcery.com/components](https://signalsandsorcery.com/components/) use the first three of these four. The fourth begins with version 1.0.
 
 ## Tiers
 
-- **Developer preview (`0.x`):** usable for evaluation and early integration; public APIs may change between minor versions.
-- **Ready to use (`0.x`):** exercised in real applications and tests; APIs are settling, though breaking changes are still possible in minor versions with release notes.
+- **Developer preview (`0.x`):** runs, and its shape still changes. Public APIs may change between minor versions.
+- **Ready to try (`0.x`):** works and is tested. Your own case, such as the plug-ins you need, is the test that is left.
+- **Ready to use (`0.x`):** tested automatically on macOS, Windows and Linux (Glyphwork in browsers), and at work in real applications. APIs are settling, though breaking changes are still possible in minor versions with release notes.
 - **Stable (`1.0+`):** strict SemVer compatibility across minor and patch releases.
 
 ## Written 1.0 criteria

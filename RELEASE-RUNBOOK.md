@@ -16,36 +16,42 @@ This runbook documents the steps to cut a release of Signals & Sorcery component
 - Update `CHANGELOG.md` and bump versions cleanly.
 - Confirm release artifacts contain no local machine paths or secrets.
 
-## 2. Rust crates (`crates.io`) layered order
+## 2. Rust crates (`crates.io`), in order
 
-Publish lower layers first and wait for the `crates.io` index before publishing dependents:
+A crate can be published only when every crate it names is already in the `crates.io` index, the ones its tests use included. This order holds for all
+crates that are published today. Leave out what has no new version, and wait for the index before the next line.
 
-- **Layer 0 (no internal Signals & Sorcery dependencies):**
-  - `runecraft-audio-core`
-  - `orrery-musical-time`
-  - `runepact-contract`
-- **Layer 1 (depend on Layer 0):**
-  - `leyline-audio-graph`
-  - `cantrips-audio-dsp`
-  - `aethergate-audio-platform`
-  - `scriptorium-audio-media`
-  - `tapestry-session-model`
-  - `procession-timeline-engine`
-  - `familiar-plugin-sdk`
-- **Layer 2 (depend on Layer 1):**
-  - `summoner-plugin-host`
-  - `wayfinder-interactive-music`
-  - `minstrel-audio-player`
-  - `grimoire-daw-engine`
+| | Repository | Crates, in this order |
+| --- | --- | --- |
+| 1 | `runecraft-audio-core` | `runecraft-contracts`, `runecraft-core`, `runecraft-rt`, `runecraft-ipc`, `runecraft-log` |
+| 2 | `orrery-musical-time` | `orrery-time` |
+| 3 | `cantrips-audio-dsp` | `cantrips`, `cantrips-synth` |
+| 4 | `tapestry-session-model` | `tapestry-store` |
+| 5 | `leyline-audio-graph` | `leyline-audio-graph`, `leyline-notes` |
+| 6 | `scriptorium-audio-media` | `scriptorium-flac`, `scriptorium-codec`, `scriptorium-midi` |
+| 7 | `aethergate-audio-platform` | `aethergate`, then `aethergate-cpal`, `-coreaudio`, `-wasapi`, `-ios`, `-android`, `-web` |
+| 8 | `procession-timeline-engine` | `procession` |
+| 9 | `wayfinder-interactive-music` | `wayfinder-music` |
+| 10 | `runepact-contract` | `runepact`, `runepact-reader` |
+| 11 | `summoner-plugin-host` | `summoner-proto`, `summoner-rt`, `summoner-plugin`, `summoner` |
+| 12 | `grimoire-daw-engine` | `grimoire-core` |
+
+Not on `crates.io`: the crates of `familiar-plugin-sdk`, `minstrel-audio-player` and `simulacrum-synth`, and every crate not named above. Other repositories use
+those at an exact commit.
 
 For each crate:
 
 ```sh
 cargo publish --dry-run --locked -p <crate>
 cargo publish --locked -p <crate>
-git tag -a vX.Y.Z -m "<crate> X.Y.Z"
-git push origin vX.Y.Z
+git tag -a <crate>-vX.Y.Z -m "<crate> X.Y.Z"
+git push origin <crate>-vX.Y.Z
 ```
+
+The crate's name is part of the tag because the crates of one repository have versions of their own.
+
+Afterwards, bring the list on the developer site up to date: put the versions into `src/.vuepress/public/crates.json` of `signals-and-sorcery-docs`, then run
+`node scripts/published-crates.mjs --write` and `node scripts/published-crates.mjs --registry` there.
 
 ## 3. Glyphwork (`glyphwork-audio-ui`)
 
