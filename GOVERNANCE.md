@@ -16,7 +16,7 @@ Every reusable component, player, and format repository stays **MIT**:
 
 - `runecraft-audio-core`, `orrery-musical-time`, `leyline-audio-graph`, `cantrips-audio-dsp`, `aethergate-audio-platform`, `procession-timeline-engine`, `scriptorium-audio-media`, `tapestry-session-model`, `summoner-plugin-host`, `familiar-plugin-sdk`, `wayfinder-interactive-music`, `minstrel-audio-player`, `grimoire-daw-engine`, `glyphwork-audio-ui`, `simulacrum-synth`, `athanor-packer`, `blueprints`, `runepact-contract`, and `sas-arrangement-export-contract`.
 
-The Rust repositories guard their dependency trees in CI with `cargo deny check`, so that GPL, LGPL, or AGPL dependencies cannot enter silently. Glyphwork's CI refuses any outside dependency. `simulacrum-synth`, `athanor-packer` and `sas-arrangement-export-contract` have no such check yet.
+Every Rust repository guards its dependency tree in CI with `cargo deny check`, so that GPL, LGPL, or AGPL dependencies cannot enter silently. Glyphwork's CI refuses any outside dependency. `athanor-packer` and `sas-arrangement-export-contract` have no automated licence check yet.
 
 The `*-wasm-headless` repositories and `signalsmith-stretch-wasm` are builds of other people's work. Each keeps the licence of its original, and some of those are GPL: read the `LICENSE` there.
 
