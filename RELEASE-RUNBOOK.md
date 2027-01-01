@@ -1,6 +1,6 @@
 # Release runbook
 
-This runbook documents the steps to cut a release of Signals & Sorcery components, Glyphwork, and Studio.
+This runbook documents the steps to cut a release of Signals & Sorcery components, Glyphwork, and Lab.
 
 ## 1. Pre-release checks
 
@@ -63,7 +63,7 @@ git tag -a vX.Y.Z -m "glyphwork X.Y.Z"
 git push origin vX.Y.Z
 ```
 
-## 4. Studio (`studio`)
+## 4. Lab (`studio`)
 
 1. Build and smoke-test installers for the target platform (macOS Apple silicon, Linux `.deb` + AppImage, Windows x64).
 2. Upload installers and record exact `url`, `version`, `sha256`, `bytes`, `date`, `releaseNotesUrl`, and `sourceUrl` (`https://github.com/signalsandsorcery/studio/tree/vX.Y.Z-<platform>`) in `downloads.json`.

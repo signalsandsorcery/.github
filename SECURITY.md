@@ -6,8 +6,8 @@ This policy covers the public repositories in the [Signals & Sorcery](https://gi
 
 Please report security issues privately rather than opening a public issue:
 
-1. **Preferred:** use **Security → Advisories → Report a vulnerability** on the affected repository.
-2. **Cross-repository or infrastructure reports:** email `stevehiehn@gmail.com`.
+1. If the affected repository shows **Report a vulnerability** on its **Security** page, use that.
+2. If it does not, or the problem is in more than one repository or in our servers, email `stevehiehn@gmail.com`.
 
 ## What to include
 
@@ -23,7 +23,7 @@ Security reports are welcome for:
 - Archive extraction or path-traversal bugs.
 - Plug-in host sandbox or process-isolation escapes.
 - Accidental introduction of copyleft dependencies into MIT-licensed crates or packages.
-- Authentication, authorization, content-security-policy, or data-exposure issues in web components or Studio.
+- Authentication, authorization, content-security-policy, or data-exposure issues in web components or Lab.
 
 ## Response and disclosure
 

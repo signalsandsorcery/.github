@@ -29,7 +29,7 @@ A published version of a file format does not change. A change to `.sasplay` or 
 
 ## Licence
 
-Your contribution is under the licence of the repository you send it to: MIT for the components, Minstrel, Wayfinder and the formats, GPL-3.0-only for Studio. Send only work that you may license that way, and name the source of anything you did not make.
+Your contribution is under the licence of the repository you send it to: MIT for the components, Minstrel, Wayfinder and the formats, GPL-3.0-only for Lab (the repository `studio`). Send only work that you may license that way, and name the source of anything you did not make.
 
 ## Project governance and security
 

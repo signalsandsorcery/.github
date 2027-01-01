@@ -20,14 +20,14 @@ Every Rust repository guards its dependency tree in CI with `cargo deny check`, 
 
 The `*-wasm-headless` repositories and `signalsmith-stretch-wasm` are builds of other people's work. Each keeps the licence of its original, and some of those are GPL: read the `LICENSE` there.
 
-**Studio** (`studio`) is licensed under **GPL-3.0-only**.
+**Lab** (the repository `studio`) is licensed under **GPL-3.0-only**.
 
 ## How to fork and continue
 
 Anyone may fork and continue Signals & Sorcery without upstream permission under the repository licences above:
 
 1. **Fork the repositories you need** into your own GitHub organization or account.
-2. **Preserve licence files and attribution:** keep `LICENSE` intact in MIT forks and obey GPL-3.0-only (including corresponding source) for Studio forks.
+2. **Preserve licence files and attribution:** keep `LICENSE` intact in MIT forks and obey GPL-3.0-only (including corresponding source) for forks of Lab.
 3. **Keep builds reproducible:** cross-repository dependencies are pinned either to published `crates.io` versions or to exact 40-character git commit SHAs in `Cargo.toml` or `.github/siblings.txt` — never floating branches.
 4. **Update pins in your fork:** when you change a forked dependency, update its `rev = "<sha>"` in `Cargo.toml` (and `allow-git` in `deny.toml` if the repository URL changes) or its entry in `.github/siblings.txt`.
 5. **Run CI in your fork:** every repository named above has its checks in `.github/workflows/` (`validate.yml` in `sas-arrangement-export-contract`, `ci.yml` in all others).
