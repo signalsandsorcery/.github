@@ -66,6 +66,6 @@ git push origin vX.Y.Z
 ## 4. Studio (`studio`)
 
 1. Build and smoke-test installers for the target platform (macOS Apple silicon, Linux `.deb` + AppImage, Windows x64).
-2. Upload installers and record exact `url`, `version`, `sha256`, `bytes`, `date`, `releaseNotesUrl`, and `sourceUrl` (`https://github.com/signalsandsorcery/studio/tree/vX.Y.Z`) in `downloads.json`.
-3. Push the annotated release tag `vX.Y.Z` to `signalsandsorcery/studio` (and platform tag `vX.Y.Z-<platform>` when releasing per platform).
+2. Upload installers and record exact `url`, `version`, `sha256`, `bytes`, `date`, `releaseNotesUrl`, and `sourceUrl` (`https://github.com/signalsandsorcery/studio/tree/vX.Y.Z-<platform>`) in `downloads.json`.
+3. Push the annotated platform tag `vX.Y.Z-<platform>` (`mac`, `linux` or `windows`) to `signalsandsorcery/studio`, on the very commit the installer was built from, and `vX.Y.Z` with the first platform of a version. A later platform may be built from a later commit, so a download links its platform's tag.
 4. Verify the live [downloads page](https://signalsandsorcery.com/downloads/) links both the installer and **Source of this version** matching `downloads.json`.
