@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A question or an idea
+    url: https://github.com/orgs/signalsandsorcery/discussions
+    about: Ask in Discussions, also when you are not sure that it is a bug.
+  - name: A security problem
+    url: https://github.com/signalsandsorcery/.github/blob/main/SECURITY.md
+    about: Please do not open an issue for it. This page says how to report it privately.
